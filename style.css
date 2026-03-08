@@ -1,0 +1,42 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f2f2f2;
+text-align:center;
+}
+
+header{
+background:#2c3e50;
+color:white;
+padding:40px;
+}
+
+h1{
+margin:0;
+}
+
+section{
+padding:40px;
+}
+
+.galerij{
+background:white;
+}
+
+.foto-grid{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.foto-grid img{
+width:250px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+footer{
+background:#ddd;
+padding:20px;
+}
